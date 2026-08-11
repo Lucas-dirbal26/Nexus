@@ -19,6 +19,40 @@ body{
     font-family: Inter, sans-serif;
 }
 
+.app{
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+}
+
+.header_container{
+    display: block;
+    width: 100vw;
+    height: 72px;
+    background-color: green;
+}
+
+.left_container{
+    display:block;
+    height: 100%;
+    width: 260px;
+    background-color: red;
+}
+
+.feed_container{
+    display: block;
+    height: 100%;
+    width: 100%;
+    background-color: blue;
+}
+
+.right_container{
+    display:block;
+    height: 100%;
+    width: 320px;
+    background-color: yellow;
+}
+
 h1{
     color: var(--accent-color);
 }
